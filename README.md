@@ -19,8 +19,10 @@ A lightweight, crash-resilient persistent key-value storage engine implemented i
 Compile the standalone system using any standard C++17 compiler:
 ```bash
 g++ -std=c++17 main.cpp -o kvengine.exe
+```
 
 ### Execution
 Run the compiled executable to verify the write, crash simulation, and automated recovery loops:
 ```bash
 .\kvengine.exe
+```
